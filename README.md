@@ -1,2 +1,24 @@
-# Customer-Shopping-Behavior-Analysis
-End-to-end retail intelligence project using python, SQL server, and Power BI to analyze customer shopping behavior, revenue patterns, and product performance. The project focuses on customer segmentation, discount impact, subscription analysis, and inventory-related insights to support data-driven business decision-making.
+🛍️ Customer Shopping Behavior - End-to-End Project
+📌 Project Overview
+This project analyzes customer shopping behavior using Python, SQL Server, and Power BI. It helps understand customer segments, revenue patterns, product performance, and discount impact.
+🧰 Tools Used
+Python (Data cleaning)
+SQL Server (Data analysis)
+Power BI (Dashboard)
+📊 Key Analysis
+Customer segmentation (new, returning, loyal)
+Revenue by gender and age group
+Product performance analysis
+Subscription vs non-subscription behavior
+Discount impact on purchases
+🎯 Key Insights
+Clothing is the top-performing category
+Loyal and returning customers generate most revenue
+Discounts influence purchase behavior
+Subscription users behave differently from non-subscribers
+📈 Dashboard
+(Add Power BI screenshots here)
+🚀 Goal
+To convert raw retail data into business insights for better decision-making.
+👤 Author
+suneera Jasni
